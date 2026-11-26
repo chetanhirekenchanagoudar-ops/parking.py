@@ -1,4 +1,5 @@
 print("====parking fee calculator=====")
+vehicle_number = int(input(Enter vehicle number:))
 print("\n vehicle types:")
 print("1.Two wheeler. Rs-20/hour")
 print("2.Four wheeler. Rs-50/hour")
@@ -23,6 +24,7 @@ if hours <= 0:
     exit()
 total fee = rate*hours
 print("\n===== PARKING RECEIPT =====")
+print("vehicle number:",vehicle_number)
 print("Vehicle Type:", vehicle_type)
 print("Parking Duration:", hours, "hours")
 print("Total Parking Fee: Rs.", total_fee)
